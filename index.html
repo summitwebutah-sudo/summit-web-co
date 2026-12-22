@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Summit Web Co. | Affordable Website Design in Utah</title>
+<meta name="claude:search" content="A one-page website for Summit Web Co., a small web design business serving Utah. Visitors see the services, simple pricing packages, past work, common questions and a contact form to request a free mockup. Deep navy design with an illustrated mountain range and a browser mockup.">
+<meta name="description" content="Affordable, mobile-friendly websites for Utah small businesses. Built by a local designer in Salt Lake City, at a fraction of agency prices. Get a free mockup.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;800&family=Red+Hat+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"Summit Web Co.","url":"https://summitwebutah.com","email":"summitwebutah@gmail.com","areaServed":{"@type":"State","name":"Utah"},"description":"Affordable website design for Utah small businesses.","priceRange":"$$"}
+</script>
+<style>
+:root{color-scheme:light dark;--navy:#0b1433;--blue:#3b4fd8;--teal:#4fc1c6;--sun:#f7e463;--red:#e8452c;--bg:light-dark(#ffffff,#0b1433);--alt:light-dark(#f2f4fb,#111c45);--ink:light-dark(#0b1433,#eef1ff);--soft:light-dark(#4a5375,#aeb6d8);--line:light-dark(#dde2f2,#24306a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Red Hat Display",system-ui,sans-serif;line-height:1.05;margin:0 0 .5em}
+h2{font-size:clamp(30px,4.5vw,46px);font-weight:800}
+h3{font-size:21px;font-weight:700;line-height:1.2}
+p{margin:0 0 1em}a{color:inherit}
+.wrap{max-width:1180px;margin:auto;padding:0 20px}
+section{padding:84px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:999px;font:700 16px "Red Hat Display",sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer}
+.btn.main{background:var(--sun);color:var(--navy)}
+.btn.ghost{border-color:currentColor;color:inherit;background:none}
+.btn:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--navy);color:#fff}
+nav .wrap{display:flex;align-items:center;gap:20px;min-height:64px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;font:800 20px "Red Hat Display",sans-serif;text-decoration:none;margin-right:auto}
+nav .links{display:flex;gap:22px;flex-wrap:wrap}
+nav .links a{text-decoration:none;font-weight:600;opacity:.85}
+nav .links a:hover{opacity:1}
+@media(max-width:700px){nav .links{display:none}}
+</style>
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#top"><svg width="34" height="24" viewBox="0 0 34 24" aria-hidden="true"><path d="M0 24 11 6l6 9 5-7 12 16z" fill="#4fc1c6"/><path d="M11 6l3 5-3-1-3 2z" fill="#fff"/></svg>Summit Web Co.</a>
+    <div class="links"><a href="#work">Work</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></div>
+    <a class="btn main" href="#contact" style="min-height:42px">Free mockup</a>
+  </div>
+</nav>
+
+<style>
+.hero{background:var(--navy);color:#fff;padding:64px 0 0;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px;align-items:center}
+.hero h1{font-size:clamp(38px,5.6vw,60px);font-weight:800}
+.hero p.lead{font-size:19px;color:#c9d0f2;max-width:34em}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0 14px}
+.hero .note{font-size:15px;color:#9aa4d6}
+.browser{background:#fff;border-radius:14px;box-shadow:0 30px 60px rgba(0,0,0,.35);overflow:hidden;color:var(--navy)}
+.browser .bar{display:flex;gap:6px;align-items:center;padding:10px 14px;background:#e9ecf7}
+.browser .bar i{width:10px;height:10px;border-radius:50%;background:#c3c9e3}
+.browser .bar span{margin-left:10px;font-size:13px;background:#fff;border-radius:6px;padding:3px 10px;color:#4a5375}
+.browser .shot{padding:22px;display:grid;gap:12px}
+.mock-h{height:26px;width:70%;background:var(--navy);border-radius:6px}
+.mock-p{height:10px;background:#dfe3f3;border-radius:5px}
+.mock-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:6px}
+.mock-row div{height:70px;border-radius:8px}
+.mock-btn{height:30px;width:120px;background:var(--red);border-radius:999px}
+.range{display:block;width:100%;height:auto;margin-top:40px}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.browser{max-width:520px}}
+</style>
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <h1>Websites for Utah small businesses, without agency prices.</h1>
+      <p class="lead">Clean, fast, mobile-friendly sites built by a local designer in Salt Lake City. Simple pricing, real person to talk to, and a free mockup before you pay anything.</p>
+      <div class="ctas"><a class="btn main" href="#contact">Get a free mockup</a><a class="btn ghost" href="#pricing">See pricing</a></div>
+      <p class="note">Sites from $500, or $0 down at $99/mo. Serving all of Utah.</p>
+    </div>
+    <div class="browser" aria-hidden="true">
+      <div class="bar"><i></i><i></i><i></i><span>yourbusiness.com</span></div>
+      <div class="shot">
+        <div class="mock-h"></div>
+        <div class="mock-p" style="width:92%"></div>
+        <div class="mock-p" style="width:78%"></div>
+        <div class="mock-btn"></div>
+        <div class="mock-row"><div style="background:#3b4fd8"></div><div style="background:#4fc1c6"></div><div style="background:#f7e463"></div></div>
+      </div>
+    </div>
+  </div>
+  <svg class="range" viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 220V150l120-70 90 50 140-110 110 80 80-40 150 90 120-100 140 110 90-50 150 70 130-60 120 60v40z" fill="#1d2a66"/>
+    <path d="M350 20l40 30-30-6-30 14zM910 10l35 32-28-8-28 12z" fill="#e9ecf7"/>
+    <path d="M0 220V180l160-50 140 40 180-70 160 70 140-40 180 60 160-50 140 40 180-30v70z" fill="var(--bg)"/>
+  </svg>
+</header>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:34px}
+.step{padding:26px;border-radius:16px;background:var(--alt)}
+.step b{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--blue);color:#fff;font:800 18px "Red Hat Display",sans-serif;margin-bottom:14px}
+.step p{color:var(--soft);margin:0}
+@media(max-width:800px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="how">
+  <div class="wrap">
+    <h2>How it works</h2>
+    <p style="color:var(--soft);max-width:40em">No long calls, no confusing contracts. You tell me about your business, I show you what your site could look like, and you only pay once you like it.</p>
+    <div class="steps">
+      <div class="step"><b>1</b><h3>Tell me about your business</h3><p>Fill out the short form below. What you do, who your customers are, and any site you have now.</p></div>
+      <div class="step"><b>2</b><h3>Get a free mockup</h3><p>I design a preview of your new homepage, free. If you don't love it, you walk away owing nothing.</p></div>
+      <div class="step"><b>3</b><h3>Launch and relax</h3><p>Pay 50% to start, I build the rest, you get 2 rounds of changes, and your site goes live on your own domain.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+#work{background:var(--alt)}
+.work{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center;margin-top:30px}
+.golf{border-radius:16px;overflow:hidden;background:#0f3b2e;color:#fff;aspect-ratio:16/10;display:grid;align-content:end;padding:28px;position:relative}
+.golf svg{position:absolute;inset:0;width:100%;height:100%}
+.golf div{position:relative}
+.golf small{display:inline-block;background:rgba(255,255,255,.15);border-radius:999px;padding:3px 12px;font-size:14px;margin-bottom:10px}
+.golf strong{display:block;font:800 clamp(22px,3vw,30px) "Red Hat Display",sans-serif}
+.work ul{padding-left:20px;color:var(--soft)}
+.work li{margin-bottom:6px}
+@media(max-width:800px){.work{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="work">
+  <div class="wrap">
+    <h2>Recent work</h2>
+    <div class="work">
+      <div class="golf" aria-hidden="true">
+        <svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice"><rect width="400" height="250" fill="#13493a"/><path d="M0 170q100-60 200-20t200-10v110H0z" fill="#1f6b52"/><path d="M0 200q120-40 240-10t160 0v60H0z" fill="#2c8a67"/><circle cx="300" cy="70" r="26" fill="#f7e463" opacity=".85"/><path d="M250 150v-60l26 10-26 10" stroke="#fff" stroke-width="3" fill="#e8452c"/></svg>
+        <div><small>English and Japanese</small><strong>Golf tours between the US and Japan</strong></div>
+      </div>
+      <div>
+        <h3>A bilingual tour company site</h3>
+        <p style="color:var(--soft)">A full website for a golf tour business that takes groups between Utah and Japan, with every page in both English and Japanese.</p>
+        <ul>
+          <li>Works in two languages with one switch</li>
+          <li>Full-screen course video on the homepage</li>
+          <li>Booking buttons on every page</li>
+          <li>Fast and mobile-friendly</li>
+        </ul>
+        <p><a class="btn ghost" href="https://omoshirogorufu.com" target="_blank" rel="noopener">See the live site</a></p>
+        <p style="font-size:15px;color:var(--soft);margin:0">Your business could be next. The first few clients get a special launch price below.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:34px}
+.plan{border:2px solid var(--line);border-radius:18px;padding:28px;display:flex;flex-direction:column}
+.plan.top{border-color:var(--blue);background:var(--alt)}
+.plan .tag{align-self:flex-start;background:var(--blue);color:#fff;font-size:13px;font-weight:600;border-radius:999px;padding:3px 12px;margin-bottom:12px}
+.price{font:800 44px "Red Hat Display",sans-serif;margin:6px 0 2px}
+.price span{font-size:17px;font-weight:500;color:var(--soft)}
+.plan ul{padding-left:20px;margin:16px 0 22px;color:var(--soft);flex:1}
+.plan li{margin-bottom:6px}
+.extras{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:22px}
+.extra{border-radius:18px;padding:24px 28px;background:var(--navy);color:#fff}
+.extra p{color:#c9d0f2;margin:0}
+.extra .price{font-size:30px;color:var(--sun)}
+.launch{margin-top:22px;border-radius:18px;padding:22px 28px;background:var(--sun);color:var(--navy);display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.launch strong{font:800 22px "Red Hat Display",sans-serif}
+.launch p{margin:0;flex:1 1 280px}
+@media(max-width:900px){.plans,.extras{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="pricing">
+  <div class="wrap">
+    <h2>Simple, honest pricing</h2>
+    <p style="color:var(--soft);max-width:42em">Most agencies start in the thousands. These prices are flat, with no surprise fees. You own your domain and your content.</p>
+    <div class="plans">
+      <div class="plan">
+        <h3>Starter</h3>
+        <div class="price">$500</div>
+        <p style="color:var(--soft);margin:0">For getting online fast.</p>
+        <ul><li>Up to 3 pages</li><li>Clean, proven layout</li><li>Contact form and Google Map</li><li>Looks great on phones</li><li>2 rounds of changes</li><li>Ready in about 1 week</li></ul>
+        <a class="btn ghost" href="#contact">Start with Starter</a>
+      </div>
+      <div class="plan top">
+        <span class="tag">Most popular</span>
+        <h3>Standard</h3>
+        <div class="price">$950</div>
+        <p style="color:var(--soft);margin:0">A site built around your brand.</p>
+        <ul><li>Up to 6 pages</li><li>Custom design for your brand</li><li>Gallery, menu or booking link</li><li>Basic local Google search setup</li><li>2 rounds of changes</li><li>Ready in about 2 weeks</li></ul>
+        <a class="btn main" href="#contact">Get Standard</a>
+      </div>
+      <div class="plan">
+        <h3>$0 down</h3>
+        <div class="price">$99<span>/mo</span></div>
+        <p style="color:var(--soft);margin:0">No big upfront cost.</p>
+        <ul><li>The Standard site</li><li>Care plan included</li><li>12 months, then $59/mo</li><li>Hosting, updates and edits covered</li><li>Easy on cash flow</li></ul>
+        <a class="btn ghost" href="#contact">Ask about $0 down</a>
+      </div>
+    </div>
+    <div class="extras">
+      <div class="extra"><h3>Care plan</h3><div class="price">$59/mo</div><p>Hosting, backups, updates and small edits each month, so you never have to touch it.</p></div>
+      <div class="extra"><h3>Add-ons</h3><div class="price">+$39/mo each</div><p>A website chat assistant, help replying to Google reviews, or online booking.</p></div>
+    </div>
+    <div class="launch"><strong>Launch special</strong><p>My first 3 clients get a full site for $250 in exchange for an honest review and permission to show the site here.</p><a class="btn" style="background:var(--navy);color:#fff" href="#contact">Claim a spot</a></div>
+  </div>
+</section>
+
+<style>
+#about{background:var(--alt)}
+.about{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:40px;align-items:center}
+.badge{aspect-ratio:1;border-radius:24px;background:var(--navy);display:grid;place-items:center}
+.about p{color:var(--soft)}
+@media(max-width:800px){.about{grid-template-columns:minmax(0,1fr)}.badge{max-width:260px}}
+</style>
+<section id="about">
+  <div class="wrap about">
+    <div class="badge" aria-hidden="true"><svg viewBox="0 0 200 200" width="70%"><path d="M10 170 80 50l35 55 25-35 50 100z" fill="#4fc1c6"/><path d="M80 50l18 28-18-5-18 9z" fill="#fff"/><circle cx="150" cy="50" r="16" fill="#f7e463"/></svg></div>
+    <div>
+      <h2>Hi, I'm Truman</h2>
+      <p>I'm a business student at the University of Utah and a Salt Lake City local. I build websites with modern tools that let me move fast, which is how I keep prices low without cutting corners.</p>
+      <p>When you work with Summit Web Co., you talk to me directly, not a sales team. I reply quickly, explain things in plain English, and stick around after launch.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.faq{max-width:820px;margin-top:26px}
+details{border-bottom:1px solid var(--line);padding:18px 0}
+summary{cursor:pointer;font:700 19px "Red Hat Display",sans-serif;list-style:none;display:flex;justify-content:space-between;gap:16px;min-height:28px}
+summary::after{content:"+";color:var(--blue);font-size:24px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{color:var(--soft);margin:12px 0 0}
+</style>
+<section id="faq">
+  <div class="wrap">
+    <h2>Questions people ask</h2>
+    <div class="faq" id="faqList"></div>
+  </div>
+</section>
+
+<style>
+#contact{background:var(--navy);color:#fff}
+.contact{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:40px}
+.contact p{color:#c9d0f2}
+form{display:grid;gap:14px;background:#fff;color:var(--navy);padding:28px;border-radius:18px}
+label{font-weight:600;font-size:15px;display:grid;gap:6px}
+input,textarea,select{font:16px "Red Hat Text",sans-serif;padding:12px 14px;border:2px solid #dde2f2;border-radius:10px;background:#fff;color:var(--navy);width:100%}
+textarea{min-height:120px;resize:vertical}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+#formMsg{margin:0;font-weight:600}
+@media(max-width:800px){.contact,.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="contact">
+  <div class="wrap contact">
+    <div>
+      <h2>Get your free mockup</h2>
+      <p>Tell me a little about your business and I'll send you a free homepage mockup, usually within a few days. No pressure and no obligation.</p>
+      <p>Prefer email? Write to <a href="mailto:summitwebutah@gmail.com" style="color:var(--sun)">summitwebutah@gmail.com</a></p>
+      <p style="font-size:15px;color:#9aa4d6">Serving Salt Lake City, Utah County, Davis, Weber, Park City, St. George, Logan and everywhere in between.</p>
+    </div>
+    <form id="leadForm">
+      <div class="two">
+        <label>Your name<input id="f-name" name="name" autocomplete="name" required></label>
+        <label>Business name<input id="f-biz" name="business" autocomplete="organization" required></label>
+      </div>
+      <div class="two">
+        <label>Email<input id="f-email" name="email" type="email" autocomplete="email" required></label>
+        <label>City<input id="f-city" name="city" autocomplete="address-level2"></label>
+      </div>
+      <label>Current website (if any)<input id="f-site" name="current_site" placeholder="yourbusiness.com"></label>
+      <label>What are you looking for?
+        <select id="f-plan" name="plan"><option>Not sure yet</option><option>Starter, $500</option><option>Standard, $950</option><option>$0 down, $99/mo</option><option>Launch special, $250</option><option>Fix or redesign my current site</option></select>
+      </label>
+      <label>Tell me about your business<textarea id="f-msg" name="message" placeholder="What you do, who your customers are, anything you like or hate about your current site"></textarea></label>
+      <button class="btn main" type="submit">Send and get my free mockup</button>
+      <p id="formMsg" role="status"></p>
+    </form>
+  </div>
+</section>
+
+<style>
+footer{background:#070d24;color:#9aa4d6;padding:28px 0;font-size:15px}
+footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
+</style>
+<footer>
+  <div class="wrap"><span>© <span id="yr"></span> Summit Web Co. · Salt Lake City, Utah</span><span>summitwebutah@gmail.com</span></div>
+</footer>
+
+<script>
+{
+  const faqs = [
+    ["How is this so much cheaper than an agency?", "I'm a one-person business with low overhead, and I use modern tools that let me build quickly. You get a clean, professional site without paying for a sales team and an office."],
+    ["Do I own my website and domain?", "Yes. The domain is registered in your name and the content is yours. If you ever want to leave, I'll help you move it."],
+    ["What do I need to give you?", "Your logo if you have one, photos of your work or space, your hours, and a short description of what you do. If you don't have something, I'll help you put it together."],
+    ["How does payment work?", "For one-time builds, 50% to start and 50% when your site is ready to launch. The $0 down option is a monthly payment for 12 months with the care plan included."],
+    ["What if I already have a website?", "I can redesign it or fix what's broken. Send me the link in the form and the free mockup will show what it could look like."],
+    ["Do I have to sign up for the care plan?", "No. It's optional. Without it, I hand the site over to you after launch. With it, I handle hosting, updates and small edits every month."]
+  ];
+  document.getElementById("faqList").innerHTML = faqs.map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join("");
+  document.getElementById("yr").textContent = new Date().getFullYear();
+
+  // Web3Forms access key goes here once Truman makes his free account (sends form messages to summitwebutah@gmail.com).
+  const KEY = "186a8dcc-7c93-4f40-a941-d653f3550aa6";
+  const form = document.getElementById("leadForm");
+  const msg = document.getElementById("formMsg");
+  form.addEventListener("submit", async e => {
+    e.preventDefault();
+    if (!KEY) { msg.textContent = "The form isn't connected yet. Please email summitwebutah@gmail.com for now."; return; }
+    msg.textContent = "Sending...";
+    const data = Object.fromEntries(new FormData(form));
+    data.access_key = KEY;
+    data.subject = "New website lead: " + (data.business || data.name);
+    try {
+      const r = await fetch("https://api.web3forms.com/submit", {method: "POST", headers: {"Content-Type": "application/json", Accept: "application/json"}, body: JSON.stringify(data)});
+      const j = await r.json();
+      if (j.success) { msg.textContent = "Thanks! I'll get back to you within a day or two."; form.reset(); }
+      else throw new Error();
+    } catch { msg.textContent = "That didn't go through. Please email summitwebutah@gmail.com instead."; }
+  });
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
