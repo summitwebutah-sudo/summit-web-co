@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Granite Peak Coffee · Sample design by Summit Web Co.</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='20' fill='%23d9e4c8'/%3E%3Cpath d='M18 26h24v8a12 12 0 0 1-24 0z' fill='%231c1914'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbfaf6;--ink:#1c1914;--soft:#7a736a;--sage:#d9e4c8;--moss:#59663f;--peach:#f6dcc6;--line:#ebe7de}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+img{display:block;width:100%;height:100%;object-fit:cover}a{color:inherit;text-decoration:none}
+.m{font-family:"DM Mono",monospace;font-size:12px;letter-spacing:.04em;text-transform:lowercase}
+h1,h2,h3{font-weight:800;letter-spacing:-.045em;line-height:.95;margin:0;text-transform:lowercase}
+.wrap{max-width:1320px;margin:auto;padding:0 24px}
+.demo{background:var(--ink);color:#d8d2c6;font-size:13px;padding:7px 16px;display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap;position:relative}
+.demo a{color:#fff;text-decoration:underline}.demo .back{position:absolute;left:16px;font-weight:500;text-decoration:none;padding:2px 10px;border:1px solid currentColor;border-radius:999px}
+nav .wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:76px}
+nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0}
+.logo{font-weight:800;font-size:20px;letter-spacing:-.04em;display:flex;align-items:center;gap:8px}
+.logo i{width:10px;height:10px;border-radius:50%;background:var(--moss)}
+.pill{justify-self:end;display:inline-flex;align-items:center;gap:8px;height:44px;padding:0 20px;border-radius:999px;background:var(--ink);color:var(--bg);font-weight:600;font-size:14px;transition:transform .2s}
+.pill:hover{transform:translateY(-2px)}.pill.light{background:#fff;color:var(--ink)}.pill.sage{background:var(--sage);color:var(--ink)}
+.hero .frame{position:relative;border-radius:28px;overflow:hidden;height:min(78vh,720px);min-height:500px}
+.hero .frame:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(28,25,20,0) 45%,rgba(28,25,20,.6))}
+.hero h1{position:absolute;left:36px;bottom:30px;z-index:1;color:#fff;font-size:clamp(56px,9vw,150px);max-width:7em}
+.sticker{position:absolute;right:34px;top:30px;z-index:1;width:128px;height:128px;border-radius:50%;background:var(--sage);display:grid;place-items:center;text-align:center;font:500 12px/1.3 "DM Mono",monospace;animation:rot 18s linear infinite}
+.sticker b{display:block;font:800 26px "Plus Jakarta Sans",sans-serif;letter-spacing:-.04em}
+@keyframes rot{to{transform:rotate(360deg)}}
+.under{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;padding:22px 4px 0}
+.under p{margin:0;font-size:18px;max-width:34em;color:var(--soft)}.under p b{color:var(--ink);font-weight:600}
+section{padding:110px 0}
+.head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:36px}
+h2{font-size:clamp(44px,6vw,92px)}
+.menu{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.dish{background:#fff;border:1px solid var(--line);border-radius:24px;overflow:hidden;transition:transform .35s,box-shadow .35s}
+.dish:hover{transform:translateY(-6px);box-shadow:0 22px 44px rgba(28,25,20,.08)}
+.dish .ph{aspect-ratio:1/1;overflow:hidden}
+.dish .tx{padding:20px 22px 22px;display:flex;justify-content:space-between;gap:12px;align-items:start}
+.dish h3{font-size:24px;letter-spacing:-.03em}.dish p{margin:6px 0 0;color:var(--soft);font-size:14px}
+.dish .pr{background:var(--sage);border-radius:999px;padding:5px 12px;font:500 13px "DM Mono",monospace;white-space:nowrap}
+.more{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.more span{border:1px solid var(--line);background:#fff;border-radius:999px;padding:9px 16px;font-size:14px}.more span em{font-style:normal;color:var(--soft);margin-left:8px;font-family:"DM Mono",monospace;font-size:12px}
+.beans{background:var(--ink);color:var(--bg);border-radius:32px;padding:70px 56px}
+.beans h2{color:var(--bg)}
+.origins{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+.o{border:1px solid rgba(251,250,246,.16);border-radius:22px;padding:26px}
+.o .dot{width:46px;height:46px;border-radius:50%;margin-bottom:34px}
+.o h3{font-size:30px}.o p{color:#b8b1a5;margin:8px 0 0;font-size:15px}
+.notes{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}.notes span{background:rgba(251,250,246,.1);border-radius:999px;padding:4px 10px}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.visit .ph{border-radius:28px;overflow:hidden;min-height:420px}
+.visit .card{background:var(--peach);border-radius:28px;padding:44px;display:flex;flex-direction:column;justify-content:space-between;gap:30px}
+.hrs div{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid rgba(28,25,20,.14)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:40px;padding-bottom:40px;color:var(--soft);font-size:13px}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}.rv.in{opacity:1;transform:none}
+@media(max-width:900px){nav ul{display:none}nav .wrap{grid-template-columns:1fr auto}.menu,.origins,.visit{grid-template-columns:1fr}.beans{padding:40px 24px}.sticker{width:96px;height:96px;right:18px;top:18px}.sticker b{font-size:20px}.hero h1{left:22px;bottom:22px}.demo{flex-direction:column;gap:6px}.demo .back{position:static}section{padding:80px 0}}
+@media(prefers-reduced-motion:reduce){.sticker{animation:none}.rv{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+<div class="demo"><a class="back" href="index.html#work">← Back to Summit Web Co.</a><span>A sample design by Summit Web Co. Granite Peak Coffee is a made-up business. <a href="index.html#contact">Want a site like this?</a></span></div>
+<nav><div class="wrap">
+  <ul class="m"><li><a href="#menu">menu</a></li><li><a href="#beans">beans</a></li><li><a href="#visit">visit</a></li></ul>
+  <a class="logo" href="#"><i></i>granite peak</a>
+  <a class="pill" href="#menu">order ahead →</a>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+  <div class="frame">
+    <img src="coffee-hero.jpg" alt="Sunlit coffee shop with a wood counter, espresso machine and window seats" width="1800" height="1013">
+    <h1>good coffee, slow mornings.</h1>
+    <div class="sticker"><span><b>6:30</b>open daily<br>till 6 pm</span></div>
+  </div>
+  <div class="under"><p><b>Small-batch coffee roasted in-house every week,</b> pastries out of the oven at six, and a window seat with your name on it.</p><div style="display:flex;gap:10px"><a class="pill sage" href="#menu">see the menu</a><a class="pill light" style="border:1px solid var(--line)" href="#visit">find us</a></div></div>
+</div></header>
+
+<section id="menu"><div class="wrap">
+  <div class="head rv"><h2>what we're<br>pouring.</h2><span class="m" style="color:var(--soft)">oat, almond or whole milk · no upcharge</span></div>
+  <div class="menu rv">
+    <div class="dish"><div class="ph"><img src="coffee-latte.jpg" alt="Latte with leaf latte art" loading="lazy" width="1100" height="1375"></div><div class="tx"><div><h3>honey lavender latte</h3><p>local honey, house lavender syrup</p></div><span class="pr">5.75</span></div></div>
+    <div class="dish"><div class="ph"><img src="coffee-pour.jpg" alt="Barista pouring steamed milk" loading="lazy" width="1100" height="1375"></div><div class="tx"><div><h3>the cortado</h3><p>equal parts espresso and milk</p></div><span class="pr">4.25</span></div></div>
+    <div class="dish"><div class="ph"><img src="coffee-pastry.jpg" alt="Almond croissants on a plate" loading="lazy" width="1100" height="1375"></div><div class="tx"><div><h3>almond croissant</h3><p>baked at 6 am, gone by noon</p></div><span class="pr">4.25</span></div></div>
+  </div>
+  <div class="more rv"><span>canyon cold brew<em>4.50</em></span><span>pour-over<em>5.00</em></span><span>chai<em>5.00</em></span><span>matcha latte<em>5.50</em></span><span>cardamom bun<em>4.00</em></span><span>breakfast burrito<em>8.50</em></span></div>
+</div></section>
+
+<section id="beans" style="padding-top:0"><div class="wrap">
+  <div class="beans rv">
+    <div class="head" style="margin:0"><h2>roasted in<br>the back room.</h2><span class="m" style="color:#b8b1a5">new single origin every week</span></div>
+    <div class="origins">
+      <div class="o"><div class="dot" style="background:#e8b86a"></div><span class="m" style="color:#b8b1a5">ethiopia · washed</span><h3>yirgacheffe</h3><div class="notes m"><span>jasmine</span><span>lemon</span><span>honey</span></div></div>
+      <div class="o"><div class="dot" style="background:#c96b4a"></div><span class="m" style="color:#b8b1a5">colombia · natural</span><h3>huila</h3><div class="notes m"><span>red berry</span><span>cocoa</span></div></div>
+      <div class="o"><div class="dot" style="background:var(--sage)"></div><span class="m" style="color:#b8b1a5">house blend</span><h3>morning light</h3><div class="notes m"><span>caramel</span><span>almond</span><span>smooth</span></div></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="visit" style="padding-top:0"><div class="wrap visit">
+  <div class="ph rv"><img src="coffee-hero.jpg" alt="Inside the coffee shop" loading="lazy" style="object-position:15% 50%" width="1800" height="1013"></div>
+  <div class="card rv"><div><span class="m">come say hi</span><h2 style="margin-top:12px">pull up<br>a chair.</h2></div>
+    <div class="hrs"><div><span>mon to fri</span><b>6:30 am to 6 pm</b></div><div><span>saturday</span><b>7 am to 6 pm</b></div><div><span>sunday</span><b>8 am to 2 pm</b></div></div>
+    <p style="margin:0">Sample address, Salt Lake City, UT · (555) 010-0123</p>
+  </div>
+</div></section>
+
+<footer><div class="wrap"><span>© Granite Peak Coffee (a made-up business)</span><span>Sample design by <a href="index.html" style="text-decoration:underline">Summit Web Co.</a></span></div></footer>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
